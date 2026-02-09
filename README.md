@@ -143,9 +143,9 @@ Possible extensions:
 
 ## Author
 
-[Your Name]
+[Mohammad Ali Othman]
 
-Data Science & Artificial Intelligence Student
+Data Science Student
 Computer Vision and Deep Learning Enthusiast
 
 ---
